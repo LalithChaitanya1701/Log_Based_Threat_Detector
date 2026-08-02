@@ -1,0 +1,5 @@
+# Core Dependencies for LogThreatDetector
+# Note: tkinter and standard libraries (smtplib, threading, re, hashlib) are included in standard Python distributions.
+
+# Build & Packaging
+pyinstaller>=6.0.0

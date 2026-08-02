@@ -1,0 +1,12 @@
+2026-08-02 10:00:01 INFO [Auth] User john logged in successfully from 192.168.1.10
+2026-08-02 10:02:15 WARNING [Auth] failed password for user admin from 192.168.1.105
+2026-08-02 10:02:18 WARNING [Auth] failed password for user admin from 192.168.1.105
+2026-08-02 10:02:22 WARNING [Auth] failed password for user root from 192.168.1.105
+2026-08-02 10:05:00 CRITICAL [Kernel] root login attempted from 10.0.0.45
+2026-08-02 10:12:30 INFO [Web] GET /index.html 200 - IP 192.168.1.50
+2026-08-02 10:14:22 ALERT [Firewall] port scan detected from IP 172.16.0.99 on ports 22,80,443,3306
+2026-08-02 10:18:45 ERROR [Web] HTTP POST /login - select * from users where username='admin' -- IP 203.0.113.42
+2026-08-02 10:22:11 WARNING [Web] GET /comments?search=<script>alert('xss')</script> IP 198.51.100.18
+2026-08-02 10:30:00 CRITICAL [Antivirus] malware signature detected in file temp_installer.exe from 192.168.1.200
+2026-08-02 10:35:12 WARNING [FileServer] access denied for user guest attempting to open /etc/shadow from 192.168.1.88
+2026-08-02 10:40:05 ERROR [FileServer] unauthorized access attempt to confidential_report.pdf from 192.168.1.88
